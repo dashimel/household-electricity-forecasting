@@ -1,0 +1,11 @@
+task,model,n,MAE,RMSE,R2,accuracy,balanced_accuracy,precision,recall,F1,AUC,TN,FP,FN,TP,group,level
+regression,Linear (multiple),67,4.282686856358536,6.13257510373951,-0.022010908069975965,,,,,,,,,,,season,Autumn
+classification,Logistic (multiple),67,,,,0.8059701492537313,0.5876068376068376,0.5,0.23076923076923078,0.3157894736842105,0.7136752136752137,51.0,3.0,10.0,3.0,season,Autumn
+regression,Linear (multiple),45,3.5276082264598503,4.635787247189223,0.0668045753441715,,,,,,,,,,,season,Spring
+classification,Logistic (multiple),45,,,,0.9111111111111111,0.5,0.0,0.0,0.0,0.6402439024390244,41.0,0.0,4.0,0.0,season,Spring
+regression,Linear (multiple),55,3.678404571075355,4.258414271475187,0.5860507301022344,,,,,,,,,,,season,Summer
+classification,Logistic (multiple),55,,,,0.9818181818181818,0.5,0.0,0.0,0.0,1.0,54.0,0.0,1.0,0.0,season,Summer
+regression,Linear (multiple),122,3.45085296642862,4.628018688763044,0.5431725921398725,,,,,,,,,,,weekpart,Weekday
+classification,Logistic (multiple),122,,,,0.9262295081967213,0.5,0.0,0.0,0.0,0.8230088495575222,113.0,0.0,9.0,0.0,weekpart,Weekday
+regression,Linear (multiple),45,5.04423509047929,6.448346304762167,0.3748616452568194,,,,,,,,,,,weekpart,Weekend
+classification,Logistic (multiple),45,,,,0.8,0.625,0.5,0.3333333333333333,0.4,0.7160493827160493,33.0,3.0,6.0,3.0,weekpart,Weekend
