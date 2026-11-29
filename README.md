@@ -67,3 +67,6 @@ The random forest has a fixed seed and runs single-threaded. The source records 
 ## Data and attribution
 Georges Hebrail and Alice Berard (2006), *Individual Household Electric Power Consumption*. UCI Machine Learning Repository. [Dataset and documentation](https://doi.org/10.24432/C58K54) · [Kaggle mirror](https://www.kaggle.com/datasets/uciml/electric-power-consumption-data-set) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 This build uses the original UCI ZIP. SHA-256 is recorded in results/audit.json. Changes include aggregation, derived features, figures and statistical models. The sample London marathon notebook supplied the teaching structure. Its race data are outside this project.
+
+## Code review and quality evidence
+See [CONTRIBUTING.md](CONTRIBUTING.md) for branch history, local checks and the review workflow. The automated suite covers meter units, partial data, duplicate timestamps across chunks, calendar gaps and future-data leakage. The reproduction check compares a fresh model run against the published outputs.
