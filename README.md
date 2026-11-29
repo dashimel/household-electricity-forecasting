@@ -1,1 +1,0 @@
-# household-electricity-forecasting
