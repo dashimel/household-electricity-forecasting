@@ -1,0 +1,11 @@
+{
+  "selected_regressor": "Linear (multiple)",
+  "selected_classifier": "Logistic (multiple)",
+  "high_threshold_kwh": 31.9,
+  "eligible": 909,
+  "train_days": 742,
+  "test_days": 167,
+  "test_start": "2010-04-01",
+  "test_first_observed": "2010-04-01",
+  "test_last_observed": "2010-11-25"
+}

@@ -21,7 +21,7 @@ def prepare(archive):
         for chunk in pd.read_csv(stream, sep=';', usecols=['Date', 'Time', 'Global_active_power'],
                                  na_values=['?'], chunksize=150_000):
             times = pd.to_datetime(chunk.Date + ' ' + chunk.Time, format='%d/%m/%Y %H:%M:%S')
-            delta = times.diff().dt.total_seconds()
+            delta = times.diff().dt.total_seconds().copy()
             if last is not None:
                 delta.iloc[0] = (times.iloc[0] - last).total_seconds()
             if (delta.dropna() <= 0).any() or (delta.dropna() % 60 != 0).any():
